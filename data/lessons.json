@@ -1303,7 +1303,7 @@
     "A failed release"
    ],
    "correctIndex": 0,
-   "explain": "The glossary describes a disaster by its severity and by the loss of critical business functions.",
+   "explain": "A disaster is defined by its severity and by the loss of critical business functions.",
    "source": "ITIL (Version 5) Master Glossary (official)"
   },
   {
@@ -1355,7 +1355,7 @@
    "id": "U085",
    "module": "M3",
    "type": "mc",
-   "q": "Which wording is used for step 6 of the Continual Improvement Model in the online ITIL 5 guide?",
+   "q": "In the Continual Improvement Model, which question checks results against targets?",
    "options": [
     "Did we get there?",
     "Who approved the change?",
@@ -1363,22 +1363,22 @@
     "What is the vision?"
    ],
    "correctIndex": 0,
-   "explain": "Step 6 checks results against targets. The book words it 'Are we getting there?'. Confirm in the official syllabus.",
+   "explain": "Step 6 checks results against targets.",
    "source": "Online: open-exam-prep ITIL V5 guide (independent)"
   },
   {
    "id": "U086",
    "module": "M3",
    "type": "mc",
-   "q": "How does the improvement model finish in the online ITIL 5 guide?",
+   "q": "Which question is the last step of the Continual Improvement Model?",
    "options": [
-    "How do we keep the momentum going? (and it loops back to step 1)",
+    "How do we keep the momentum going?",
     "Where are we now?",
     "Close the project",
     "Who is accountable?"
    ],
    "correctIndex": 0,
-   "explain": "The last step embeds the change and keeps improving, so the model is iterative.",
+   "explain": "The last step keeps the improvement going, and the model then loops back to the first step.",
    "source": "Online: open-exam-prep ITIL V5 guide (independent)"
   },
   {

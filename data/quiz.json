@@ -300,156 +300,6 @@
   "verified": true
  },
  {
-  "id": "Q021",
-  "category": "EX",
-  "module": "M0",
-  "q": "The ITIL Foundation (Version 5) exam is intended to assess recall and understanding of what?",
-  "options": [
-   "The ITIL framework as described in the syllabus",
-   "Any ITIL-related website",
-   "Only the official book glossary",
-   "Project management methods only"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1",
-  "verified": true
- },
- {
-  "id": "Q022",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'Key ITIL terms and definitions' carry in the exam?",
-  "options": [
-   "30%",
-   "5%",
-   "40%",
-   "20%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q023",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'The ITIL Four Dimensions of Product and Service Management' carry in the exam?",
-  "options": [
-   "10%",
-   "15%",
-   "25%",
-   "40%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q024",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'The ITIL Product and Service Lifecycle' carry in the exam?",
-  "options": [
-   "10%",
-   "40%",
-   "15%",
-   "25%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q025",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'The ITIL Value System' carry in the exam?",
-  "options": [
-   "40%",
-   "2.5%",
-   "5%",
-   "30%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q026",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'Value stream identification, mapping, and management' carry in the exam?",
-  "options": [
-   "5%",
-   "40%",
-   "2.5%",
-   "10%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q027",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'ITIL and AI' carry in the exam?",
-  "options": [
-   "2.5%",
-   "10%",
-   "40%",
-   "30%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q028",
-  "category": "EX",
-  "module": "M0",
-  "q": "What weighting does the category 'ITIL and other frameworks' carry in the exam?",
-  "options": [
-   "2.5%",
-   "40%",
-   "25%",
-   "20%"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q029",
-  "category": "EX",
-  "module": "M0",
-  "q": "Which category carries the highest weighting?",
-  "options": [
-   "The ITIL Value System",
-   "Key ITIL terms and definitions",
-   "The ITIL Product and Service Lifecycle",
-   "ITIL and AI"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
-  "id": "Q030",
-  "category": "EX",
-  "module": "M0",
-  "q": "Which two categories carry the same weighting of 10%?",
-  "options": [
-   "Four Dimensions and Product and Service Lifecycle",
-   "Key terms and Value System",
-   "ITIL and AI and ITIL and other frameworks",
-   "Value streams and Four Dimensions"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5 Exam specification",
-  "verified": true
- },
- {
   "id": "Q031",
   "category": "FD",
   "module": "M5",
@@ -1026,7 +876,7 @@
   "id": "Q068",
   "category": "VS",
   "module": "M3",
-  "q": "How many components of the ITIL Value System does the syllabus list?",
+  "q": "How many components does the ITIL Value System have?",
   "options": [
    "Five",
    "Three",
@@ -1034,7 +884,7 @@
    "Seven"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
@@ -1198,7 +1048,7 @@
   "id": "Q079",
   "category": "VS",
   "module": "M2",
-  "q": "How many ITIL Guiding Principles does the syllabus list?",
+  "q": "How many ITIL guiding principles are there?",
   "options": [
    "Seven",
    "Five",
@@ -1206,14 +1056,14 @@
    "Four"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q080",
   "category": "VS",
   "module": "M4",
-  "q": "Which are the management practice groups named in the syllabus?",
+  "q": "Into which two groups are management practices divided?",
   "options": [
    "General practices and product and service management practices",
    "Technical practices and security practices",
@@ -1221,7 +1071,7 @@
    "Internal practices and external practices"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.5.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T106"
  },
@@ -1229,7 +1079,7 @@
   "id": "Q081",
   "category": "VS",
   "module": "M4",
-  "q": "Which is a management practice group named in the syllabus?",
+  "q": "Which is one of the two groups of management practices?",
   "options": [
    "General",
    "Security",
@@ -1237,7 +1087,7 @@
    "Financial"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.5.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T106"
  },
@@ -1245,15 +1095,15 @@
   "id": "Q082",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes an incident?",
   "options": [
-   "Incident",
-   "Outage window",
-   "Workaround ticket",
-   "Risk appetite"
+   "An unplanned interruption to a service, or a drop in its quality",
+   "Any change of state that matters for managing a service or other item",
+   "A cause, or potential cause, of one or more incidents",
+   "A flaw or vulnerability that may cause incidents"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T088"
  },
@@ -1261,15 +1111,15 @@
   "id": "Q083",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes an event?",
   "options": [
-   "Event",
-   "Outage window",
-   "Backlog item",
-   "Handover"
+   "Any change of state that matters for managing a service or other item",
+   "An unplanned interruption to a service, or a drop in its quality",
+   "A cause, or potential cause, of one or more incidents",
+   "A problem that has been analysed but not resolved"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T089"
  },
@@ -1277,15 +1127,15 @@
   "id": "Q084",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes a service request?",
   "options": [
-   "Service request",
-   "Handover",
-   "Backlog item",
-   "Change freeze"
+   "A request from a user that starts a service action agreed as a normal part of service delivery",
+   "An unplanned interruption to a service, or a drop in its quality",
+   "Any change of state that matters for managing a service or other item",
+   "A flaw or vulnerability that may cause incidents"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T098"
  },
@@ -1293,15 +1143,15 @@
   "id": "Q085",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes a disaster?",
   "options": [
-   "Disaster",
-   "Workaround ticket",
-   "Priority matrix",
-   "Backlog item"
+   "A sudden, unplanned event that causes great damage or serious loss, so critical business functions can't be provided for a predetermined minimum period",
+   "An unplanned interruption to a service, or a drop in its quality",
+   "A flaw or vulnerability that may cause incidents",
+   "Any change of state that matters for managing a service or other item"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T099"
  },
@@ -1309,15 +1159,15 @@
   "id": "Q086",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes a problem?",
   "options": [
-   "Problem",
-   "Priority matrix",
-   "Handover",
-   "Escalation"
+   "A cause, or potential cause, of one or more incidents",
+   "An unplanned interruption to a service, or a drop in its quality",
+   "A problem that has been analysed but not resolved",
+   "Any change of state that matters for managing a service or other item"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T100"
  },
@@ -1325,15 +1175,15 @@
   "id": "Q087",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes an error?",
   "options": [
-   "Error",
-   "Outage window",
-   "Workaround ticket",
-   "Change freeze"
+   "A flaw or vulnerability that may cause incidents",
+   "A cause, or potential cause, of one or more incidents",
+   "An unplanned interruption to a service, or a drop in its quality",
+   "Any change of state that matters for managing a service or other item"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T101"
  },
@@ -1341,15 +1191,15 @@
   "id": "Q088",
   "category": "VS",
   "module": "M4",
-  "q": "Which of these terms is listed in the syllabus under the value chain (to be defined at Bloom's level 1)?",
+  "q": "Which describes a known error?",
   "options": [
-   "Known error",
-   "Priority matrix",
-   "Escalation",
-   "Workaround ticket"
+   "A problem that has been analysed but not resolved",
+   "A cause, or potential cause, of one or more incidents",
+   "A flaw or vulnerability that may cause incidents",
+   "An unplanned interruption to a service, or a drop in its quality"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.3, 4.4.7, 4.4.8",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T102"
  },
@@ -1357,37 +1207,37 @@
   "id": "Q089",
   "category": "VS",
   "module": "M4",
-  "q": "Which three terms must a candidate be able to distinguish between?",
+  "q": "Which statement correctly separates a problem from an incident?",
   "options": [
-   "Problem, error and known error",
-   "Incident, event and request",
-   "Release, test and deploy",
-   "Metric, CSF and SLA"
+   "A problem is a cause (or potential cause) of incidents; an incident is an unplanned interruption or drop in quality",
+   "A problem is an unplanned interruption; an incident is the cause of problems",
+   "They mean the same thing",
+   "A problem is always planned; an incident never is"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.10",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q090",
   "category": "VS",
   "module": "M4",
-  "q": "Which pair of terms includes critical success factor (CSF)?",
+  "q": "Which describes a critical success factor (CSF)?",
   "options": [
-   "Metric and critical success factor",
-   "Incident and known error",
-   "Utility and warranty",
-   "Cost and risk"
+   "A necessary precondition for achieving the intended results",
+   "A set of metrics describing the expected or achieved quality of a service",
+   "A measurement or calculation that is monitored or reported for management and improvement",
+   "A documented agreement between a provider and a consumer on the services required and the expected level of service"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.5.6",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q091",
   "category": "VS",
   "module": "M3",
-  "q": "Which three terms does the syllabus group under continuous practices in the value chain?",
+  "q": "Which three terms are the continuous practices in the value chain?",
   "options": [
    "Continuous integration, continuous delivery and continuous deployment",
    "Continuous planning, continuous audit and continuous billing",
@@ -1395,52 +1245,52 @@
    "Continuous monitoring, continuous closure and continuous quality"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.5",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q092",
   "category": "VS",
   "module": "M3",
-  "q": "Which set of terms includes Site Reliability Engineering (SRE)?",
+  "q": "What is Site Reliability Engineering (SRE)?",
   "options": [
-   "Reliability, Site Reliability Engineering (SRE) and observability",
-   "Incident, event and service request",
-   "Product specification, prototype and release",
-   "Governance, strategy and mission"
+   "Applying software engineering to infrastructure and operations problems, to build scalable, highly reliable systems",
+   "Analysing and deciding with the recognition that systems and their context have different levels of complexity",
+   "The ability to understand what is happening inside a system from the data it produces",
+   "The ability to perform the intended function consistently, for a stated time, under stated conditions"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.6",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q093",
   "category": "VS",
   "module": "M3",
-  "q": "Which pair of terms includes product specification?",
+  "q": "Which describes a product specification?",
   "options": [
-   "Product specification and product prototype",
-   "Release and test",
-   "Metric and CSF",
-   "Value stream and operating model"
+   "A written description of the properties, requirements and characteristics of a product, service or item",
+   "A version of a service or other item, or a group of them, made available for use",
+   "An early version used to show form, function and operation before full development or release",
+   "Checking something against requirements or expectations"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q094",
   "category": "VS",
   "module": "M3",
-  "q": "Which pair of terms includes release?",
+  "q": "Which describes a release?",
   "options": [
-   "Release and test",
-   "Incident and event",
-   "Product specification and prototype",
-   "Metric and CSF"
+   "A version of a service or other item, or a group of them, made available for use",
+   "An early version used to show form, function and operation before full development or release",
+   "A written description of the properties, requirements and characteristics of a product, service or item",
+   "Checking something against requirements or expectations"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.4.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
@@ -1460,25 +1310,10 @@
   "termId": "T103"
  },
  {
-  "id": "Q096",
-  "category": "VS",
-  "module": "M3",
-  "q": "What must a candidate do about the steps of the ITIL Continual Improvement Model?",
-  "options": [
-   "List them (Bloom's level 1) and understand them (level 2)",
-   "Only list them, at Bloom's level 1",
-   "Only explain them, at Bloom's level 2",
-   "Memorize how long each step takes"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.6.1, 4.6.2",
-  "verified": true
- },
- {
   "id": "Q097",
   "category": "VM",
   "module": "M6",
-  "q": "Which is a type of value stream named in the syllabus?",
+  "q": "Which is a type of value stream?",
   "options": [
    "Core",
    "Legacy",
@@ -1486,7 +1321,7 @@
    "Primary"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.1.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T113"
  },
@@ -1494,7 +1329,7 @@
   "id": "Q098",
   "category": "VM",
   "module": "M6",
-  "q": "Which is a type of value stream named in the syllabus?",
+  "q": "Which is a type of value stream?",
   "options": [
    "Enabling",
    "Internal",
@@ -1502,7 +1337,7 @@
    "Fast"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.1.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T114"
  },
@@ -1510,7 +1345,7 @@
   "id": "Q099",
   "category": "VM",
   "module": "M6",
-  "q": "Which pair of value stream types does the syllabus name?",
+  "q": "Which pair are the two types of value stream?",
   "options": [
    "Core and enabling",
    "Primary and secondary",
@@ -1518,22 +1353,22 @@
    "Operational and strategic"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.1.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q100",
   "category": "VM",
   "module": "M6",
-  "q": "Which two concepts does category 5 pair together?",
+  "q": "What is value stream mapping?",
   "options": [
-   "Value stream mapping and value stream management",
-   "Value stream design and value stream audit",
-   "Value chain mapping and value chain billing",
-   "Process mapping and process closure"
+   "Drawing the steps, flow, dependencies and delays involved in creating and delivering value",
+   "Managing and improving value streams over time to improve flow, performance and value delivery",
+   "A value stream that supports the core value streams by serving internal customers",
+   "The operating model of activities used to create and deliver products and services"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.1.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T115"
  },
@@ -1541,15 +1376,15 @@
   "id": "Q101",
   "category": "VM",
   "module": "M6",
-  "q": "Which of these terms must candidates be able to define?",
+  "q": "What is complexity thinking?",
   "options": [
-   "Complexity thinking",
-   "Lean thinking",
-   "Design thinking",
-   "Systems audit"
+   "Analysing and deciding with the recognition that systems and their context have different levels of complexity",
+   "The operating model of activities an organization uses to create and deliver products and services",
+   "Drawing the steps, flow, dependencies and delays involved in creating and delivering value",
+   "Managing and improving value streams over time to improve flow, performance and value delivery"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.1.3",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T117"
  },
@@ -1557,30 +1392,30 @@
   "id": "Q102",
   "category": "VM",
   "module": "M6",
-  "q": "Which syllabus topic says workflows need to be optimized for complexity?",
+  "q": "In a complex system, what should optimizing a workflow focus on?",
   "options": [
-   "Application of value streams",
-   "Purpose of value stream mapping",
-   "Key concepts of value stream mapping",
-   "Components of the value system"
+   "Improving end-to-end flow while managing variability",
+   "Forcing rigid standardization of every step",
+   "Optimizing each single activity on its own",
+   "Removing all feedback loops"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.2.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q103",
   "category": "AI",
   "module": "M6",
-  "q": "Which topic is in the ITIL and AI category of the syllabus?",
+  "q": "What does AI governance do?",
   "options": [
-   "AI governance",
-   "ITIL Cloud Model",
-   "Edge AI",
-   "ITIL Robotics Model"
+   "Directs, controls and monitors AI use so AI-enabled products create value and stay ethical, secure and compliant",
+   "AI that creates new content, such as text, images or code, from patterns learned from existing data",
+   "How well an organization can use AI effectively, responsibly and consistently",
+   "AI that acts on a user's behalf, doing predefined tasks on its own within agreed boundaries, under human oversight"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T123"
  },
@@ -1588,15 +1423,15 @@
   "id": "Q104",
   "category": "AI",
   "module": "M6",
-  "q": "Which topic is in the ITIL and AI category of the syllabus?",
+  "q": "Which describes agentic AI?",
   "options": [
-   "Agentic AI",
-   "Edge AI",
-   "AI cost recovery",
-   "ITIL Cloud Model"
+   "AI that acts on a user's behalf, doing predefined tasks on its own within agreed boundaries, under human oversight",
+   "AI that creates new content, such as text, images or code, from patterns learned from existing data",
+   "How well an organization can use AI effectively, responsibly and consistently",
+   "Directs, controls and monitors AI use so AI-enabled products create value and stay ethical, secure and compliant"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T122"
  },
@@ -1604,15 +1439,15 @@
   "id": "Q105",
   "category": "AI",
   "module": "M6",
-  "q": "Which topic is in the ITIL and AI category of the syllabus?",
+  "q": "Which list names the six capability domains of the ITIL AI Capability Model?",
   "options": [
-   "ITIL AI Capability Model",
-   "AI marketing",
-   "AI procurement",
-   "AI vendor management"
+   "Creation, coordination, communication, cognition, clarification, curation",
+   "Creation, control, compliance, cognition, clarification, cost",
+   "Collection, coordination, communication, cognition, classification, curation",
+   "Creation, coordination, collaboration, cognition, clarification, continuity"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T124"
  },
@@ -1620,15 +1455,15 @@
   "id": "Q106",
   "category": "AI",
   "module": "M6",
-  "q": "Which topic is in the ITIL and AI category of the syllabus?",
+  "q": "What does AI maturity describe?",
   "options": [
-   "AI maturity",
-   "ITIL Data Lake Model",
-   "Edge AI",
-   "AI marketing"
+   "How well an organization can use AI effectively, responsibly and consistently",
+   "AI that creates new content, such as text, images or code, from patterns learned from existing data",
+   "AI that acts on a user's behalf, doing predefined tasks on its own within agreed boundaries, under human oversight",
+   "Directs, controls and monitors AI use so AI-enabled products create value and stay ethical, secure and compliant"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T120"
  },
@@ -1636,15 +1471,15 @@
   "id": "Q107",
   "category": "AI",
   "module": "M6",
-  "q": "Which topic is in the ITIL and AI category of the syllabus?",
+  "q": "Which describes generative AI (GenAI)?",
   "options": [
-   "Generative AI (GenAI)",
-   "Edge AI",
-   "ITIL Cloud Model",
-   "AI marketing"
+   "AI that creates new content, such as text, images or code, from patterns learned from existing data",
+   "How well an organization can use AI effectively, responsibly and consistently",
+   "AI that acts on a user's behalf, doing predefined tasks on its own within agreed boundaries, under human oversight",
+   "Directs, controls and monitors AI use so AI-enabled products create value and stay ethical, secure and compliant"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T121"
  },
@@ -1652,52 +1487,37 @@
   "id": "Q108",
   "category": "AI",
   "module": "M6",
-  "q": "Which set of terms includes GenAI and Agentic AI?",
+  "q": "Which describes artificial intelligence (AI)?",
   "options": [
-   "AI, AI maturity, GenAI and Agentic AI",
-   "AI, machine learning, RPA and blockchain",
-   "AI, AIOps, ChatOps and DevOps",
-   "AI, AI hardware, AI ethics and AI procurement"
+   "Digital systems doing tasks that normally need human intelligence, such as learning from data, spotting patterns, predicting or supporting decisions",
+   "How well an organization can use AI effectively, responsibly and consistently",
+   "A project management method with defined roles, stages and controls",
+   "AI that creates new content, such as text, images or code, from patterns learned from existing data"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6.1.1",
-  "verified": true
- },
- {
-  "id": "Q109",
-  "category": "AI",
-  "module": "M6",
-  "q": "Which subtopic of ITIL and AI covers defining AI governance?",
-  "options": [
-   "ITIL AI Governance",
-   "Introduction to AI",
-   "ITIL and DevOps",
-   "AI hardware"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6.2.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q110",
   "category": "AI",
   "module": "M6",
-  "q": "Under which syllabus category does the ITIL AI Capability Model fall?",
+  "q": "Creation, coordination, communication, cognition, clarification and curation are the six capability domains of which model?",
   "options": [
-   "ITIL and AI",
-   "The ITIL Value System",
-   "ITIL and other frameworks",
-   "Key ITIL terms and definitions"
+   "ITIL AI Capability Model",
+   "ITIL Continual Improvement Model",
+   "ITIL Value System",
+   "ITIL Product and Service Lifecycle"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s6.2.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q111",
   "category": "FW",
   "module": "M6",
-  "q": "Which framework does the syllabus cover alongside ITIL?",
+  "q": "Which framework adds speed and flow between development and operations, and complements ITIL?",
   "options": [
    "DevOps",
    "Six Sigma",
@@ -1705,7 +1525,7 @@
    "ISO 9000"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s7.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T126"
  },
@@ -1713,7 +1533,7 @@
   "id": "Q112",
   "category": "FW",
   "module": "M6",
-  "q": "Which framework does the syllabus cover alongside ITIL?",
+  "q": "Which method gives finite projects defined roles, stages and controls, and complements ITIL?",
   "options": [
    "PRINCE2",
    "TOGAF",
@@ -1721,7 +1541,7 @@
    "Scrum Master Guide"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s7.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T127"
  },
@@ -1729,7 +1549,7 @@
   "id": "Q113",
   "category": "FW",
   "module": "M6",
-  "q": "Candidates must understand why which of these is important in ITIL?",
+  "q": "Which gives finite work, such as a major migration, its structure with defined roles, stages and controls?",
   "options": [
    "Project management",
    "Hardware lifecycle",
@@ -1737,37 +1557,22 @@
    "Financial audit"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s7.2.1",
-  "verified": true
- },
- {
-  "id": "Q114",
-  "category": "FW",
-  "module": "M6",
-  "q": "Which two frameworks are covered under 'ITIL and other frameworks'?",
-  "options": [
-   "DevOps and PRINCE2",
-   "COBIT and TOGAF",
-   "Six Sigma and Kanban",
-   "ISO 9000 and PMBOK"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s7",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q115",
   "category": "KT",
   "module": "M1",
-  "q": "Which is a type of service relationship named in the syllabus?",
+  "q": "Which type of service relationship has limited interaction, with little joint activity?",
   "options": [
    "Basic",
-   "Hierarchical",
-   "Adversarial",
-   "Informal"
+   "Cooperative",
+   "Collaborative",
+   "Adversarial"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T047"
  },
@@ -1775,15 +1580,15 @@
   "id": "Q116",
   "category": "KT",
   "module": "M1",
-  "q": "Which is a type of service relationship named in the syllabus?",
+  "q": "In which type of service relationship do provider and consumer coordinate, share information and work together to improve outcomes?",
   "options": [
    "Cooperative",
-   "Hierarchical",
-   "Legacy",
-   "Adversarial"
+   "Basic",
+   "Collaborative",
+   "Hierarchical"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T048"
  },
@@ -1791,15 +1596,15 @@
   "id": "Q117",
   "category": "KT",
   "module": "M1",
-  "q": "Which is a type of service relationship named in the syllabus?",
+  "q": "In which type of service relationship do provider and consumer plan together, improve together and co-create value?",
   "options": [
    "Collaborative",
-   "Premium",
-   "Adversarial",
-   "Legacy"
+   "Basic",
+   "Cooperative",
+   "Premium"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T049"
  },
@@ -1807,15 +1612,15 @@
   "id": "Q118",
   "category": "KT",
   "module": "M1",
-  "q": "Which role does the syllabus define as a key concept of service relationships?",
+  "q": "Which role authorizes the budget for service consumption?",
   "options": [
    "Sponsor",
-   "Architect",
-   "Approver",
-   "Tester"
+   "Customer",
+   "User",
+   "Architect"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T051"
  },
@@ -1823,15 +1628,15 @@
   "id": "Q119",
   "category": "KT",
   "module": "M1",
-  "q": "Which role does the syllabus define as a key concept of service relationships?",
+  "q": "Which role defines the requirements for a service and takes responsibility for the outcomes?",
   "options": [
    "Customer",
-   "Tester",
-   "Auditor",
-   "Approver"
+   "Sponsor",
+   "User",
+   "Tester"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T052"
  },
@@ -1839,15 +1644,15 @@
   "id": "Q120",
   "category": "KT",
   "module": "M1",
-  "q": "Which role does the syllabus define as a key concept of service relationships?",
+  "q": "Which role uses the services?",
   "options": [
    "User",
-   "Operator",
-   "Owner",
-   "Approver"
+   "Sponsor",
+   "Customer",
+   "Operator"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T053"
  },
@@ -1855,7 +1660,7 @@
   "id": "Q121",
   "category": "KT",
   "module": "M1",
-  "q": "Which three roles does the syllabus define for service relationships?",
+  "q": "Which three roles exist inside the service consumer organization?",
   "options": [
    "Sponsor, customer and user",
    "Owner, operator and approver",
@@ -1863,52 +1668,37 @@
    "Manager, auditor and architect"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q122",
   "category": "KT",
   "module": "M1",
-  "q": "Which four terms are the key concepts of service relationships?",
+  "q": "Which organization is responsible for delivering services and supporting them?",
   "options": [
-   "Organization, service provider, service consumer, digital product vendor",
-   "Sponsor, customer, user, supplier",
-   "Provider, partner, supplier, vendor",
-   "Organization, team, group, department"
+   "Service provider",
+   "Sponsor",
+   "Service consumer",
+   "Digital product vendor"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.1",
-  "verified": true
- },
- {
-  "id": "Q123",
-  "category": "KT",
-  "module": "M1",
-  "q": "Which set of terms includes utility and warranty?",
-  "options": [
-   "Utility, warranty, user experience and sustainability",
-   "Cost, risk, output and outcome",
-   "Quality, level, SLA and journey",
-   "Strategy, mission, vision and purpose"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.1.7",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q124",
   "category": "KT",
   "module": "M1",
-  "q": "Which pair of terms must a candidate be able to tell apart?",
+  "q": "Which statement correctly separates output from outcome?",
   "options": [
-   "Output and outcome",
-   "Utility and warranty",
-   "Cost and risk",
-   "Problem and incident"
+   "An output is what gets produced; an outcome is the result for a stakeholder that outputs help achieve",
+   "An output is always tangible; an outcome is always a document",
+   "An output is the result for a stakeholder; an outcome is what gets produced",
+   "They mean the same thing"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.3.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T040"
  },
@@ -1916,333 +1706,47 @@
   "id": "Q125",
   "category": "KT",
   "module": "M1",
-  "q": "Which pair of terms includes risk?",
+  "q": "Which describes risk?",
   "options": [
-   "Cost and risk",
-   "Output and outcome",
-   "Value and feedback",
-   "Product and service"
+   "A possible event that could cause harm or loss, or make it harder to reach objectives",
+   "The perceived benefits, usefulness and importance of something",
+   "The money spent on an activity or resource, which the consumer is responsible for",
+   "A result for a stakeholder that one or more outputs help achieve. What the output makes happen"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.3.2",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q126",
   "category": "KT",
   "module": "M1",
-  "q": "Which pair of terms includes outcome?",
+  "q": "Which describes an outcome?",
   "options": [
-   "Output and outcome",
-   "Cost and risk",
-   "Utility and warranty",
-   "Value and cost"
+   "A result for a stakeholder that one or more outputs help achieve. What the output makes happen",
+   "The perceived benefits, usefulness and importance of something",
+   "The money spent on an activity or resource, which the consumer is responsible for",
+   "A tangible or intangible deliverable of an activity. What gets produced"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.3.3",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q127",
   "category": "KT",
   "module": "M1",
-  "q": "Which of these is a key service relationship concept that candidates must define?",
+  "q": "Which is a documented agreement between a service provider and a service consumer on the services required and the expected level of service?",
   "options": [
    "Service Level Agreement (SLA)",
-   "Operational level agreement",
    "Experience level agreement",
-   "Underpinning contract"
+   "Underpinning contract",
+   "Operational level agreement"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.6",
+  "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T056"
- },
- {
-  "id": "Q128",
-  "category": "KT",
-  "module": "M1",
-  "q": "Which topic includes the term 'service journey'?",
-  "options": [
-   "Service relationships",
-   "Value co-creation",
-   "Service offerings",
-   "Product and service management"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.4.3",
-  "verified": true,
-  "termId": "T050"
- },
- {
-  "id": "Q129",
-  "category": "KT",
-  "module": "M1",
-  "q": "Which topic includes the terms value, cost, risk, output and outcome?",
-  "options": [
-   "Value co-creation",
-   "Service offerings",
-   "Service relationships",
-   "Product and service management"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s1.3",
-  "verified": true
- },
- {
-  "id": "Q130",
-  "category": "KT",
-  "module": "M1",
-  "q": "Which category in the exam carries 30%?",
-  "options": [
-   "Key ITIL terms and definitions",
-   "The ITIL Value System",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "ITIL and AI"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5",
-  "verified": true
- },
- {
-  "id": "Q131",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Governance' fall?",
-  "options": [
-   "The ITIL Value System",
-   "The ITIL Product and Service Lifecycle",
-   "ITIL and AI",
-   "ITIL and other frameworks"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q132",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Human-centred design' fall?",
-  "options": [
-   "Key ITIL terms and definitions",
-   "ITIL and other frameworks",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "The ITIL Product and Service Lifecycle"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q133",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'PESTLE' fall?",
-  "options": [
-   "The ITIL Four Dimensions of Product and Service Management",
-   "The ITIL Product and Service Lifecycle",
-   "ITIL and AI",
-   "Value stream identification, mapping, and management"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q134",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Acquire' fall?",
-  "options": [
-   "The ITIL Product and Service Lifecycle",
-   "ITIL and AI",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "ITIL and other frameworks"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q135",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Core value stream' fall?",
-  "options": [
-   "Value stream identification, mapping, and management",
-   "ITIL and other frameworks",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "Key ITIL terms and definitions"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q136",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Agentic AI' fall?",
-  "options": [
-   "ITIL and AI",
-   "The ITIL Value System",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "Value stream identification, mapping, and management"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q137",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'PRINCE2' fall?",
-  "options": [
-   "ITIL and other frameworks",
-   "Key ITIL terms and definitions",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "ITIL and AI"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q138",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Service journey' fall?",
-  "options": [
-   "Key ITIL terms and definitions",
-   "The ITIL Value System",
-   "The ITIL Product and Service Lifecycle",
-   "Value stream identification, mapping, and management"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q139",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Continual Improvement Model' fall?",
-  "options": [
-   "The ITIL Value System",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "ITIL and AI",
-   "Key ITIL terms and definitions"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q140",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Complexity thinking' fall?",
-  "options": [
-   "Value stream identification, mapping, and management",
-   "The ITIL Value System",
-   "ITIL and other frameworks",
-   "The ITIL Product and Service Lifecycle"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q141",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Observability' fall?",
-  "options": [
-   "The ITIL Value System",
-   "Value stream identification, mapping, and management",
-   "ITIL and AI",
-   "Key ITIL terms and definitions"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q142",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Known error' fall?",
-  "options": [
-   "The ITIL Value System",
-   "ITIL and AI",
-   "The ITIL Four Dimensions of Product and Service Management",
-   "ITIL and other frameworks"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q143",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Cooperative service relationship' fall?",
-  "options": [
-   "Key ITIL terms and definitions",
-   "ITIL and other frameworks",
-   "The ITIL Value System",
-   "The ITIL Four Dimensions of Product and Service Management"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q144",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'Partners and suppliers' fall?",
-  "options": [
-   "The ITIL Four Dimensions of Product and Service Management",
-   "The ITIL Value System",
-   "Value stream identification, mapping, and management",
-   "ITIL and other frameworks"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q145",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'DevOps' fall?",
-  "options": [
-   "ITIL and other frameworks",
-   "The ITIL Value System",
-   "Key ITIL terms and definitions",
-   "The ITIL Product and Service Lifecycle"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
- },
- {
-  "id": "Q146",
-  "category": "EX",
-  "module": "M0",
-  "q": "Under which syllabus category does 'AI governance' fall?",
-  "options": [
-   "ITIL and AI",
-   "Key ITIL terms and definitions",
-   "Value stream identification, mapping, and management",
-   "The ITIL Product and Service Lifecycle"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4 (category structure)",
-  "verified": true
  },
  {
   "id": "Q147",
@@ -2308,7 +1812,7 @@
   "id": "Q151",
   "category": "KT",
   "module": "M1",
-  "q": "Which TWO are service relationship roles defined in the syllabus?\n1. Sponsor\n2. Auditor\n3. Architect\n4. User",
+  "q": "Which TWO are roles in the service consumer organization?\n1. Sponsor\n2. Auditor\n3. Architect\n4. User",
   "options": [
    "1 and 3",
    "1 and 4",
@@ -2316,14 +1820,14 @@
    "3 and 4"
   ],
   "correctIndex": 1,
-  "sourceRef": "Syllabus v5.1 s1.4.4",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q152",
   "category": "VM",
   "module": "M6",
-  "q": "Which TWO are value stream types named in the syllabus?\n1. Core\n2. Backup\n3. Enabling\n4. Legacy",
+  "q": "Which TWO are types of value stream?\n1. Core\n2. Backup\n3. Enabling\n4. Legacy",
   "options": [
    "1 and 3",
    "1 and 4",
@@ -2331,14 +1835,14 @@
    "3 and 4"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s5.1.1",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
   "id": "Q153",
   "category": "AI",
   "module": "M6",
-  "q": "Which TWO are topics in the ITIL and AI category?\n1. AI hardware\n2. Agentic AI\n3. AI marketing\n4. AI governance",
+  "q": "Which TWO are AI terms used in ITIL?\n1. AI hardware\n2. Agentic AI\n3. AI marketing\n4. AI governance",
   "options": [
    "1 and 2",
    "2 and 3",
@@ -2346,7 +1850,7 @@
    "3 and 4"
   ],
   "correctIndex": 2,
-  "sourceRef": "Syllabus v5.1 s6",
+  "sourceRef": "Study book and glossary check",
   "verified": true
  },
  {
@@ -2377,6 +1881,171 @@
   ],
   "correctIndex": 1,
   "sourceRef": "Syllabus v5.1 s2, s3",
+  "verified": true
+ },
+ {
+  "id": "Q156",
+  "category": "KT",
+  "module": "M1",
+  "q": "Which describes utility?",
+  "options": [
+   "The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use)",
+   "A set of metrics describing the expected or achieved quality of a service",
+   "What the product or service does: the functionality that meets a need (fit for purpose)",
+   "How well the characteristics of a service satisfy stated and implied needs"
+  ],
+  "correctIndex": 2,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q157",
+  "category": "KT",
+  "module": "M1",
+  "q": "Which describes warranty?",
+  "options": [
+   "A formal description of one or more services, designed to meet the needs of a target consumer group",
+   "What the product or service does: the functionality that meets a need (fit for purpose)",
+   "Assurance that a product or service keeps meeting its requirements for environmental, social and economic wellbeing",
+   "The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use)"
+  ],
+  "correctIndex": 3,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q158",
+  "category": "KT",
+  "module": "M1",
+  "q": "What is value co-creation?",
+  "options": [
+   "A formal description of one or more services, designed to meet the needs of a target consumer group",
+   "Value created jointly by providers, consumers and other stakeholders through products and services",
+   "A set of metrics describing the expected or achieved quality of a service",
+   "The perceived benefits, usefulness and importance of something"
+  ],
+  "correctIndex": 1,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q159",
+  "category": "KT",
+  "module": "M1",
+  "q": "What is a service level?",
+  "options": [
+   "The assurance that it will meet agreed requirements, such as availability, capacity, security and continuity (fit for use)",
+   "How well the characteristics of a service satisfy stated and implied needs",
+   "A documented agreement between a provider and a consumer on the services required and the expected level of service",
+   "A set of metrics describing the expected or achieved quality of a service"
+  ],
+  "correctIndex": 3,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q160",
+  "category": "KT",
+  "module": "M1",
+  "q": "What is a Service Level Agreement (SLA)?",
+  "options": [
+   "A documented agreement between a provider and a consumer on the services required and the expected level of service",
+   "A formal description of one or more services, designed to meet the needs of a target consumer group",
+   "How well the characteristics of a service satisfy stated and implied needs",
+   "A set of metrics describing the expected or achieved quality of a service"
+  ],
+  "correctIndex": 0,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q161",
+  "category": "KT",
+  "module": "M1",
+  "q": "What does a digital product vendor do?",
+  "options": [
+   "An organization responsible for creating and continually improving digital products and their related service offerings",
+   "Authorizes the budget for service consumption",
+   "Defines the requirements for a service and takes responsibility for the outcomes",
+   "Uses the services"
+  ],
+  "correctIndex": 0,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q162",
+  "category": "KT",
+  "module": "M1",
+  "q": "What is a service offering?",
+  "options": [
+   "Value created jointly by providers, consumers and other stakeholders through products and services",
+   "A documented agreement between a provider and a consumer on the services required and the expected level of service",
+   "An organization responsible for creating and continually improving digital products and their related service offerings",
+   "A formal description of one or more services, designed to meet the needs of a target consumer group"
+  ],
+  "correctIndex": 3,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q163",
+  "category": "KT",
+  "module": "M1",
+  "q": "Which is an outcome rather than an output?",
+  "options": [
+   "A report published",
+   "300 tickets closed this month",
+   "A new release shipped",
+   "Users make decisions faster"
+  ],
+  "correctIndex": 3,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q164",
+  "category": "KT",
+  "module": "M1",
+  "q": "What is sustainability in ITIL?",
+  "options": [
+   "How well the characteristics of a service satisfy stated and implied needs",
+   "Assurance that a product or service keeps meeting its requirements for environmental, social and economic wellbeing",
+   "The perceived benefits, usefulness and importance of something",
+   "What the product or service does: the functionality that meets a need (fit for purpose)"
+  ],
+  "correctIndex": 1,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q165",
+  "category": "KT",
+  "module": "M1",
+  "q": "Which describes cost?",
+  "options": [
+   "The perceived benefits, usefulness and importance of something",
+   "A possible event that could cause harm or loss, or make it harder to reach objectives",
+   "A tangible or intangible deliverable of an activity. What gets produced",
+   "The money spent on an activity or resource, which the consumer is responsible for"
+  ],
+  "correctIndex": 3,
+  "sourceRef": "Study book and glossary check",
+  "verified": true
+ },
+ {
+  "id": "Q166",
+  "category": "KT",
+  "module": "M1",
+  "q": "Which describes output?",
+  "options": [
+   "A result for a stakeholder that one or more outputs help achieve. What the output makes happen",
+   "A tangible or intangible deliverable of an activity. What gets produced",
+   "A possible event that could cause harm or loss, or make it harder to reach objectives",
+   "The perceived benefits, usefulness and importance of something"
+  ],
+  "correctIndex": 1,
+  "sourceRef": "Study book and glossary check",
   "verified": true
  }
 ]
