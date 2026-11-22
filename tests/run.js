@@ -1,4 +1,4 @@
-// End-to-end test: node tests/run.js  (needs Edge or Chrome; uses playwright-core)
+﻿// End-to-end test: node tests/run.js  (needs Edge or Chrome; uses playwright-core)
 const { chromium } = require("playwright-core");
 const http = require("http"), fs = require("fs"), path = require("path");
 const root = path.join(__dirname, "..");
@@ -91,6 +91,51 @@ const srv = http.createServer((q, r) => {
     ok(fst.terms.some(t => t.id === "T001" && t.rung >= 2 && t.nextReview), "one tap marks a card as recalled and schedules it");
     await fp.click('nav button[data-v="today"]');
     ok(await fp.locator("h2", { hasText: "Do this next" }).count() === 1 && await fp.locator(".hero button").count() === 1, "Today always shows one clear next step");
+    await fctx.close();
+  }
+  // every card has a definition; review stays inside one module; levels climb step by step
+  {
+    const fctx = await b.newContext({ viewport: { width: 375, height: 740 } });
+    const fp = await fctx.newPage();
+    await fp.goto(url);
+    await fp.click('nav button[data-v="cards"]');
+    const s0 = await fp.evaluate(() => JSON.parse(JSON.stringify(S)));
+    ok(s0.terms.length >= 100 && s0.terms.every(t => t.hint && t.hint.length >= 15), "every card has a definition");
+    ok(s0.terms.filter(t => t.module === "M1").length === 36, "Module 1 has its 36 key terms");
+    await fp.click("[data-a=startrev]");
+    let seen = [], guard = 0;
+    while (await fp.locator("[data-a=revshow]").count() && guard++ < 40) {
+      seen.push(await fp.locator(".card .mut").nth(1).innerText());
+      await fp.click("[data-a=revshow]"); await fp.click("[data-a=revyes]");
+    }
+    ok(seen.length > 0 && seen.every(x => /^Module 1:/.test(x)), "a Module 1 review only has Module 1 cards (" + seen.length + ")");
+    await fp.click("[data-a=revdone]");
+    const spId = s0.terms.find(t => t.name === "Product").id;
+    const lvl = async () => (await fp.evaluate((id) => JSON.parse(localStorage.getItem("focus.v2")).terms.find(t => t.id === id).rung, spId));
+    if (await fp.locator("[data-a=back]").count()) await fp.click("[data-a=back]"); await fp.click("[data-a=openterm][data-v=" + spId + "]");
+    await fp.click("[data-a=trecall]");
+    ok(await lvl() === 2, "recall gives Level 2");
+    if (await fp.locator("[data-a=back]").count()) await fp.click("[data-a=back]"); await fp.click("[data-a=openterm][data-v=" + spId + "]");
+    await fp.click("[data-a=fstart]");
+    await fp.click("[data-a=fnext]");
+    await fp.fill("#fex", "Pays for it."); await fp.click("[data-a=fnext]");
+    await fp.fill("#fgap", "none"); await fp.click("[data-a=fnext]");
+    await fp.fill("#fsim", "Signs off the money."); await fp.fill("#fana", "wallet"); await fp.fill("#fexm", "my director"); await fp.click("[data-a=fnext]");
+    await fp.click("[data-a=fpass]");
+    ok(await lvl() === 3, "Explain pass gives Level 3");
+    if (await fp.locator("[data-a=back]").count()) await fp.click("[data-a=back]"); await fp.click("[data-a=openterm][data-v=" + spId + "]");
+    await fp.selectOption("#tmapto", { label: "Service" });
+    await fp.fill("#tmapnote", "A product is what a service is built on.");
+    await fp.click("[data-a=tmap]");
+    ok(await lvl() === 4, "Map gives Level 4");
+    await fp.fill("#tapw", "Our ticketing tool is a product we run.");
+    await fp.fill("#tapi", "Name the product owner earlier.");
+    await fp.click("[data-a=tapply]");
+    ok(await lvl() === 5, "Apply gives Level 5");
+    await fp.fill("#ttch", "A product is a set of resources arranged to offer value to a consumer.");
+    await fp.fill("#ttq", "What does a product offer?");
+    await fp.click("[data-a=tteach]");
+    ok(await lvl() === 6, "Teach gives Level 6");
     await fctx.close();
   }
   // lessons

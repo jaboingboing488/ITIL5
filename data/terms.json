@@ -267,7 +267,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "One part of a service offering: goods are handed over to the consumer, who then owns and manages them (a laptop, a licence)."
  },
  {
   "id": "T035",
@@ -285,7 +285,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "One part of a service offering: the consumer uses something the provider keeps owning and running (cloud storage, a hosted platform)."
  },
  {
   "id": "T036",
@@ -663,7 +663,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The dimension that covers culture, leadership, skills, organizational structure, and human and AI collaboration."
  },
  {
   "id": "T058",
@@ -681,7 +681,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The dimension that covers service relationships, suppliers, sourcing models and ecosystem collaboration."
  },
  {
   "id": "T059",
@@ -699,7 +699,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The dimension that covers technology foundations, AI and automation, and data, information and knowledge."
  },
  {
   "id": "T060",
@@ -717,7 +717,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The dimension that covers workflow design, process optimization and managing complexity."
  },
  {
   "id": "T061",
@@ -735,7 +735,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Look at all four dimensions together for any product or service so no area is missed. A change in one dimension usually affects the others."
  },
  {
   "id": "T062",
@@ -753,7 +753,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The external factors outside your control that shape how products and services are designed and run: political, economic, social, technological, legal, environmental."
  },
  {
   "id": "T063",
@@ -951,7 +951,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Recommendations that steer decisions and behaviour in any situation. There are seven."
  },
  {
   "id": "T074",
@@ -1005,7 +1005,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The organizational capabilities needed to do the work. They come in two groups: general management practices, and product and service management practices."
  },
  {
   "id": "T077",
@@ -1023,7 +1023,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Keeping services and practices improving. It is a recurring activity at every level, driven by feedback, metrics and performance data."
  },
  {
   "id": "T078",
@@ -1041,7 +1041,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Everything the organization does should link back to value for stakeholders."
  },
  {
   "id": "T079",
@@ -1059,7 +1059,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Assess what already exists before replacing it, and reuse what works."
  },
  {
   "id": "T080",
@@ -1077,7 +1077,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Work in small steps, gather feedback after each one, and adjust."
  },
  {
   "id": "T081",
@@ -1095,7 +1095,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Work across teams and share information openly."
  },
  {
   "id": "T082",
@@ -1113,7 +1113,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Consider the whole system, including all four dimensions, not one part alone."
  },
  {
   "id": "T083",
@@ -1131,7 +1131,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Remove unnecessary steps and avoid over-engineering."
  },
  {
   "id": "T084",
@@ -1149,7 +1149,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Improve the process first, then automate it. Automating a bad process only makes it faster."
  },
  {
   "id": "T085",
@@ -1167,7 +1167,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The seven principles apply to any organization and situation. Use them together, not one at a time or in sequence."
  },
  {
   "id": "T086",
@@ -1491,7 +1491,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "A representation of how an organization co-creates value with its customers and other stakeholders, and how it runs itself. It links purpose to execution."
  },
  {
   "id": "T104",
@@ -1509,7 +1509,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "The measures that fit each value chain activity's job, such as the quality of requirements for discover, deployment success rate for transition, and incident resolution time for support."
  },
  {
   "id": "T105",
@@ -1545,7 +1545,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Two groups: general management practices, and product and service management practices."
  },
  {
   "id": "T107",
@@ -1563,7 +1563,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Management practices are the organizational capabilities that let the organization run the value chain activities. One activity can use many practices, and one practice can serve many activities."
  },
  {
   "id": "T108",
@@ -1581,7 +1581,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Guidance for each management practice, with the same structure every time. The benefits are consistent, practical and adaptable guidance, better measurement, alignment with business goals and flexible adoption."
  },
  {
   "id": "T109",
@@ -1635,7 +1635,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "A repeating set of seven questions: What is the vision? Where are we now? Where do we want to be? How do we get there? Take action. Did we get there? How do we keep the momentum going?"
  },
  {
   "id": "T112",
@@ -1761,7 +1761,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Activities and steps, flows of information, stakeholders and roles with their hand-offs, inputs and outputs, sequence and dependencies, time and performance indicators (lead time, cycle time, waiting time, throughput), and where value is created."
  },
  {
   "id": "T119",
@@ -1887,7 +1887,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "AI can support every lifecycle activity and the value chain, for example ticket classification, predicting problems and generating knowledge articles. It augments human work, under governance and oversight."
  },
  {
   "id": "T126",
@@ -1905,7 +1905,7 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "Collaboration between development and operations that supports iteration and continuous delivery. It complements ITIL, which adds service management structure, governance and an end-to-end focus on value."
  },
  {
   "id": "T127",
@@ -1923,6 +1923,6 @@
   "confusableWith": "",
   "examTrap": "",
   "core": false,
-  "hint": ""
+  "hint": "A project management method with defined roles, stages and controls for finite projects. It complements ITIL, which then runs, supports and improves the result across the lifecycle."
  }
 ]

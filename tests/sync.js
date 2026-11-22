@@ -1,4 +1,4 @@
-// Two-device progress sync test: node tests/sync.js
+﻿// Two-device progress sync test: node tests/sync.js
 // Two separate browser contexts (phone, computer) share one stubbed GitHub contents API.
 const { chromium } = require("playwright-core");
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -71,9 +71,9 @@ const srv = http.createServer((q, r) => {
   await phone.pg.click("[data-a=wsave]");
   await phone.tab("cards");
   await phone.pg.click("[data-a=openterm] >> nth=0");
-  await phone.pg.selectOption("#trung", "3");
   await phone.pg.fill("#tpw", "Phone words");
   await phone.pg.click("[data-a=tsave]");
+  await phone.pg.click("[data-a=trecall]");
   await phone.tab("learn");
   await syncNow(phone);
   await phone.pg.waitForSelector("text=/Progress (synced|up to date)/");
@@ -84,7 +84,7 @@ const srv = http.createServer((q, r) => {
   await pc.pg.waitForTimeout(1500);
   let st = await pc.state();
   ok(st.log.workApps.some(w => w.what === "Event from the phone"), "pc received the phone's work event");
-  ok(st.terms[0].rung === 3 && st.terms[0].plainWords === "Phone words", "pc received the phone's term update");
+  ok(st.terms[0].rung === 2 && st.terms[0].plainWords === "Phone words", "pc received the phone's term update");
 
   // pc: its own entry, then sync; phone pulls and holds both
   await pc.tab("work");
