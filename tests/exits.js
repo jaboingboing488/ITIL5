@@ -32,7 +32,7 @@ const srv = http.createServer((q, r) => { let p = q.url.split("?")[0]; if (p.end
   await tab("today"); ok(/Modules passed at 100%\s*0 of 6/.test(await pg.locator("#app").innerText()), "weekly number starts at 0 of 6");
   for (const [pct, want] of [[95, "0 of 6"], [100, "1 of 6"]]) {
     await pg.evaluate(p => { act("guidehide"); S.modules.find(m => m.id === "M1").quizzes = [{ ts: Date.now(), pct: p }]; render(); }, pct);
-    ok(new RegExp("Modules passed at 100%\s*" + want).test(await pg.locator("#app").innerText()), pct + "% on the module quiz shows " + want);
+    ok(new RegExp("Modules passed at 100%\\s*" + want).test(await pg.locator("#app").innerText()), pct + "% on the module quiz shows " + want);
   }
   ok(errs.length === 0, "no console errors " + JSON.stringify(errs));
   console.log("ALL PASSED (" + n + " checks)");
