@@ -303,15 +303,15 @@
   "id": "Q031",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the ITIL Four Dimensions of Product and Service Management?",
+  "q": "Which of the four dimensions covers culture, leadership, skills and organizational structure?",
   "options": [
    "Organizations and people",
-   "Governance and risk",
-   "Tools and scripts",
-   "Budget and cost"
+   "Partners and suppliers",
+   "Information and technology",
+   "Value streams and processes"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.1.1",
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T057"
  },
@@ -319,15 +319,15 @@
   "id": "Q032",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the ITIL Four Dimensions of Product and Service Management?",
+  "q": "Which of the four dimensions covers sourcing models, suppliers and service relationships?",
   "options": [
    "Partners and suppliers",
-   "Budget and cost",
-   "Governance and risk",
-   "Incidents and problems"
+   "Organizations and people",
+   "Value streams and processes",
+   "Information and technology"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.1.1",
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T058"
  },
@@ -335,15 +335,15 @@
   "id": "Q033",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the ITIL Four Dimensions of Product and Service Management?",
+  "q": "Which of the four dimensions covers data, knowledge, automation and technology foundations?",
   "options": [
    "Information and technology",
-   "Budget and cost",
-   "Plan and build",
-   "Incidents and problems"
+   "Value streams and processes",
+   "Organizations and people",
+   "Partners and suppliers"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.1.1",
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T059"
  },
@@ -351,15 +351,15 @@
   "id": "Q034",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the ITIL Four Dimensions of Product and Service Management?",
+  "q": "Which of the four dimensions covers workflow design and process optimization?",
   "options": [
+   "Information and technology",
    "Value streams and processes",
-   "Skills and training",
-   "Budget and cost",
-   "Incidents and problems"
+   "Partners and suppliers",
+   "Organizations and people"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.1.1",
+  "correctIndex": 1,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T060"
  },
@@ -373,21 +373,6 @@
    "Partners and suppliers",
    "Value streams and processes",
    "Information and technology"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.1.1",
-  "verified": true
- },
- {
-  "id": "Q036",
-  "category": "FD",
-  "module": "M5",
-  "q": "Which is NOT one of the ITIL Four Dimensions of Product and Service Management?",
-  "options": [
-   "Customers and users",
-   "Partners and suppliers",
-   "Organizations and people",
-   "Value streams and processes"
   ],
   "correctIndex": 0,
   "sourceRef": "Syllabus v5.1 s2.1.1",
@@ -442,105 +427,105 @@
   "id": "Q040",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the external factors in PESTLE?",
+  "q": "A new government changes its national policy priorities for public digital services. Which PESTLE factor is this?",
   "options": [
    "Political",
-   "Procedural",
-   "Personal",
-   "Positional"
+   "Economic",
+   "Legal",
+   "Environmental"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.2.1",
+  "sourceRef": "Independent example; factor named in the syllabus",
   "verified": true
  },
  {
   "id": "Q041",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the external factors in PESTLE?",
+  "q": "Rising inflation forces consumers to cut what they spend on a service. Which PESTLE factor is this?",
   "options": [
-   "Economic",
-   "Ethical",
-   "Emotional",
-   "Executive"
+   "Social",
+   "Political",
+   "Technological",
+   "Economic"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.2.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent example; factor named in the syllabus",
   "verified": true
  },
  {
   "id": "Q042",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the external factors in PESTLE?",
+  "q": "Customers' habits shift and most now expect to help themselves on a phone. Which PESTLE factor is this?",
   "options": [
+   "Political",
    "Social",
-   "Strategic",
-   "Structural",
-   "Systemic"
+   "Economic",
+   "Environmental"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.2.1",
+  "correctIndex": 1,
+  "sourceRef": "Independent example; factor named in the syllabus",
   "verified": true
  },
  {
   "id": "Q043",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the external factors in PESTLE?",
+  "q": "A new kind of cloud platform changes what is possible to build. Which PESTLE factor is this?",
   "options": [
    "Technological",
-   "Technical",
-   "Training",
-   "Transactional"
+   "Social",
+   "Legal",
+   "Political"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.2.1",
+  "sourceRef": "Independent example; factor named in the syllabus",
   "verified": true
  },
  {
   "id": "Q044",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the external factors in PESTLE?",
+  "q": "A new data protection act changes how records must be stored. Which PESTLE factor is this?",
   "options": [
+   "Environmental",
    "Legal",
-   "Logistical",
-   "Local",
-   "Linear"
+   "Social",
+   "Technological"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.2.1",
+  "correctIndex": 1,
+  "sourceRef": "Independent example; factor named in the syllabus",
   "verified": true
  },
  {
   "id": "Q045",
   "category": "FD",
   "module": "M5",
-  "q": "Which is one of the external factors in PESTLE?",
+  "q": "Extreme weather and carbon targets affect where a data centre can run. Which PESTLE factor is this?",
   "options": [
    "Environmental",
-   "Evolutionary",
-   "Experimental",
-   "Enterprise"
+   "Political",
+   "Economic",
+   "Technological"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s2.2.1",
+  "sourceRef": "Independent example; factor named in the syllabus",
   "verified": true
  },
  {
   "id": "Q046",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity finds needs, opportunities and demand before anything is designed?",
   "options": [
    "Discover",
-   "Retire",
-   "Budget",
-   "Plan"
+   "Operate",
+   "Deliver",
+   "Design"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T063"
  },
@@ -548,15 +533,15 @@
   "id": "Q047",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity shapes a product or service so it meets stakeholder needs?",
   "options": [
-   "Design",
-   "Retire",
-   "Review",
-   "Plan"
+   "Operate",
+   "Acquire",
+   "Transition",
+   "Design"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T064"
  },
@@ -564,15 +549,15 @@
   "id": "Q048",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity obtains the resources, components or supplier capabilities needed?",
   "options": [
-   "Acquire",
-   "Budget",
-   "Plan",
-   "Retire"
+   "Support",
+   "Build",
+   "Transition",
+   "Acquire"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T065"
  },
@@ -580,15 +565,15 @@
   "id": "Q049",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity creates, configures and integrates the components?",
   "options": [
+   "Acquire",
    "Build",
-   "Report",
-   "Retire",
-   "Archive"
+   "Support",
+   "Design"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "correctIndex": 1,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T066"
  },
@@ -596,15 +581,15 @@
   "id": "Q050",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity moves new or changed services into controlled environments through release, testing and deployment?",
   "options": [
+   "Deliver",
+   "Design",
    "Transition",
-   "Close",
-   "Approve",
-   "Escalate"
+   "Discover"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "correctIndex": 2,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T067"
  },
@@ -612,15 +597,15 @@
   "id": "Q051",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity keeps live products and services running reliably?",
   "options": [
-   "Operate",
-   "Approve",
-   "Report",
-   "Budget"
+   "Transition",
+   "Build",
+   "Acquire",
+   "Operate"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T068"
  },
@@ -628,15 +613,15 @@
   "id": "Q052",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity makes products and services available to consumers so agreed outcomes can happen?",
   "options": [
    "Deliver",
-   "Review",
-   "Budget",
-   "Audit"
+   "Acquire",
+   "Transition",
+   "Discover"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T069"
  },
@@ -644,47 +629,17 @@
   "id": "Q053",
   "category": "LC",
   "module": "M5",
-  "q": "Which is one of the ITIL Product and Service Lifecycle activities?",
+  "q": "Which lifecycle activity responds to user needs, incidents and service requests?",
   "options": [
+   "Transition",
+   "Build",
    "Support",
-   "Report",
-   "Escalate",
-   "Budget"
+   "Design"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
+  "correctIndex": 2,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T070"
- },
- {
-  "id": "Q054",
-  "category": "LC",
-  "module": "M5",
-  "q": "Which is NOT one of the eight ITIL Product and Service Lifecycle activities?",
-  "options": [
-   "Retire",
-   "Transition",
-   "Discover",
-   "Build"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
-  "verified": true
- },
- {
-  "id": "Q055",
-  "category": "LC",
-  "module": "M5",
-  "q": "Which is NOT one of the eight ITIL Product and Service Lifecycle activities?",
-  "options": [
-   "Escalate",
-   "Design",
-   "Support",
-   "Acquire"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s3.1.1",
-  "verified": true
  },
  {
   "id": "Q056",
@@ -751,15 +706,15 @@
   "id": "Q060",
   "category": "VS",
   "module": "M3",
-  "q": "Which is a component of the ITIL Value System?",
+  "q": "Which component of the ITIL Value System gives recommendations that steer decisions in any situation?",
   "options": [
    "Guiding principles",
-   "Operating procedures",
-   "Vendor contracts",
-   "Handover"
+   "Value chain",
+   "Continual improvement",
+   "Management practices"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T073"
  },
@@ -767,15 +722,15 @@
   "id": "Q061",
   "category": "VS",
   "module": "M3",
-  "q": "Which is a component of the ITIL Value System?",
+  "q": "Which component of the ITIL Value System is how the organization is directed and controlled?",
   "options": [
+   "Guiding principles",
+   "Management practices",
    "Governance",
-   "Escalation",
-   "Release calendar",
-   "Vendor contracts"
+   "Value chain"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
+  "correctIndex": 2,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T074"
  },
@@ -783,15 +738,15 @@
   "id": "Q062",
   "category": "VS",
   "module": "M3",
-  "q": "Which is a component of the ITIL Value System?",
+  "q": "Which component of the ITIL Value System is the operating model of activities that create and deliver products and services?",
   "options": [
-   "Value chain",
-   "Vendor contracts",
-   "Release calendar",
-   "Escalation"
+   "Management practices",
+   "Continual improvement",
+   "Governance",
+   "Value chain"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T075"
  },
@@ -799,15 +754,15 @@
   "id": "Q063",
   "category": "VS",
   "module": "M3",
-  "q": "Which is a component of the ITIL Value System?",
+  "q": "Which component of the ITIL Value System is the set of organizational capabilities needed to do the work?",
   "options": [
-   "Management practices",
-   "Escalation",
-   "Vendor contracts",
-   "Handover"
+   "Guiding principles",
+   "Continual improvement",
+   "Governance",
+   "Management practices"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T076"
  },
@@ -815,32 +770,17 @@
   "id": "Q064",
   "category": "VS",
   "module": "M3",
-  "q": "Which is a component of the ITIL Value System?",
+  "q": "Which component of the ITIL Value System is a recurring activity at every level, driven by feedback and performance data?",
   "options": [
-   "Continual improvement",
-   "Operating procedures",
-   "Risk register",
-   "Escalation"
+   "Guiding principles",
+   "Management practices",
+   "Governance",
+   "Continual improvement"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent wording; item named in the syllabus",
   "verified": true,
   "termId": "T077"
- },
- {
-  "id": "Q065",
-  "category": "VS",
-  "module": "M3",
-  "q": "Which is NOT a component of the ITIL Value System?",
-  "options": [
-   "Service desk",
-   "Guiding principles",
-   "Continual improvement",
-   "Value chain"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
-  "verified": true
  },
  {
   "id": "Q066",
@@ -852,21 +792,6 @@
    "Continual improvement",
    "Management practices",
    "Guiding principles"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.1.1",
-  "verified": true
- },
- {
-  "id": "Q067",
-  "category": "VS",
-  "module": "M3",
-  "q": "Which is NOT a component of the ITIL Value System?",
-  "options": [
-   "Release calendar",
-   "Governance",
-   "Value chain",
-   "Continual improvement"
   ],
   "correctIndex": 0,
   "sourceRef": "Syllabus v5.1 s4.1.1",
@@ -891,15 +816,15 @@
   "id": "Q069",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "A team drops a report that no stakeholder finds useful. Which guiding principle is this?",
   "options": [
    "Focus on value",
-   "Minimize change to protect stability",
-   "Deliver everything in one big release",
-   "Centralize decisions with senior managers"
+   "Collaborate and promote visibility",
+   "Think and work holistically",
+   "Optimize and automate"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T078"
  },
@@ -907,15 +832,15 @@
   "id": "Q070",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "Before replacing a tool, a team checks what it already does well and reuses that. Which guiding principle is this?",
   "options": [
    "Start where you are",
-   "Plan everything before starting work",
-   "Measure individual performance closely",
-   "Minimize change to protect stability"
+   "Think and work holistically",
+   "Collaborate and promote visibility",
+   "Progress iteratively with feedback"
   ],
   "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T079"
  },
@@ -923,15 +848,15 @@
   "id": "Q071",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "A team releases in small steps and adjusts after hearing from users each time. Which guiding principle is this?",
   "options": [
+   "Think and work holistically",
+   "Focus on value",
    "Progress iteratively with feedback",
-   "Document everything before acting",
-   "Focus on cost reduction first",
-   "Centralize decisions with senior managers"
+   "Start where you are"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "correctIndex": 2,
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T080"
  },
@@ -939,15 +864,15 @@
   "id": "Q072",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "Teams share one open board so everyone can see the work and help. Which guiding principle is this?",
   "options": [
-   "Collaborate and promote visibility",
-   "Measure individual performance closely",
-   "Centralize decisions with senior managers",
-   "Deliver everything in one big release"
+   "Start where you are",
+   "Optimize and automate",
+   "Think and work holistically",
+   "Collaborate and promote visibility"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T081"
  },
@@ -955,15 +880,15 @@
   "id": "Q073",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "Before changing one process, a team looks at its effect on the whole system. Which guiding principle is this?",
   "options": [
-   "Think and work holistically",
-   "Standardize every process first",
-   "Centralize decisions with senior managers",
-   "Deliver everything in one big release"
+   "Collaborate and promote visibility",
+   "Focus on value",
+   "Start where you are",
+   "Think and work holistically"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T082"
  },
@@ -971,15 +896,15 @@
   "id": "Q074",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "A team removes two approval steps that add nothing. Which guiding principle is this?",
   "options": [
+   "Collaborate and promote visibility",
    "Keep it simple and practical",
-   "Document everything before acting",
-   "Centralize decisions with senior managers",
-   "Plan everything before starting work"
+   "Think and work holistically",
+   "Progress iteratively with feedback"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "correctIndex": 1,
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T083"
  },
@@ -987,15 +912,15 @@
   "id": "Q075",
   "category": "VS",
   "module": "M2",
-  "q": "Which is one of the ITIL Guiding Principles?",
+  "q": "A team fixes a clumsy process first, then lets software run it. Which guiding principle is this?",
   "options": [
-   "Optimize and automate",
-   "Deliver everything in one big release",
-   "Work independently to avoid delays",
-   "Centralize decisions with senior managers"
+   "Collaborate and promote visibility",
+   "Think and work holistically",
+   "Progress iteratively with feedback",
+   "Optimize and automate"
   ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
+  "correctIndex": 3,
+  "sourceRef": "Independent example; principle named in the syllabus",
   "verified": true,
   "termId": "T084"
  },
@@ -1009,36 +934,6 @@
    "Collaborate and promote visibility",
    "Think and work holistically",
    "Start where you are"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
-  "verified": true
- },
- {
-  "id": "Q077",
-  "category": "VS",
-  "module": "M2",
-  "q": "Which is NOT one of the ITIL Guiding Principles?",
-  "options": [
-   "Escalate early",
-   "Think and work holistically",
-   "Collaborate and promote visibility",
-   "Keep it simple and practical"
-  ],
-  "correctIndex": 0,
-  "sourceRef": "Syllabus v5.1 s4.2.1",
-  "verified": true
- },
- {
-  "id": "Q078",
-  "category": "VS",
-  "module": "M2",
-  "q": "Which is NOT one of the ITIL Guiding Principles?",
-  "options": [
-   "Document everything",
-   "Keep it simple and practical",
-   "Optimize and automate",
-   "Progress iteratively with feedback"
   ],
   "correctIndex": 0,
   "sourceRef": "Syllabus v5.1 s4.2.1",
@@ -1313,14 +1208,14 @@
   "id": "Q097",
   "category": "VM",
   "module": "M6",
-  "q": "Which is a type of value stream?",
+  "q": "Which type of value stream delivers value directly to consumers?",
   "options": [
-   "Core",
-   "Legacy",
-   "Fast",
-   "Primary"
+   "Legacy value stream",
+   "Core value stream",
+   "Backup value stream",
+   "Enabling value stream"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T113"
@@ -1329,14 +1224,14 @@
   "id": "Q098",
   "category": "VM",
   "module": "M6",
-  "q": "Which is a type of value stream?",
+  "q": "Which type of value stream supports other value streams by serving internal customers?",
   "options": [
-   "Enabling",
-   "Internal",
-   "Legacy",
-   "Fast"
+   "Core value stream",
+   "Enabling value stream",
+   "Backup value stream",
+   "Legacy value stream"
   ],
-  "correctIndex": 0,
+  "correctIndex": 1,
   "sourceRef": "Study book and glossary check",
   "verified": true,
   "termId": "T114"

@@ -16,6 +16,8 @@ quiz.forEach(q => {
 const META = /syllabus|criteri(on|a)|\bcategor(y|ies)\b|bloom|subtopic|\btopic\b|official|glossary|study book|the book|\bonline\b|candidate must/i;
 quiz.filter(q => q.module !== "M0").forEach(q => { if (META.test(q.q + " " + q.options.join(" "))) bad.push("about the syllabus, not the subject: " + q.id); });
 (JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "lessons.json"), "utf8")).questions || []).forEach(u => { if (META.test(u.q + " " + (u.options || []).join(" ") + " " + (u.explain || ""))) bad.push("about the syllabus, not the subject: " + u.id); });
+const stems = new Set();
+quiz.forEach(q => { if (stems.has(q.q)) bad.push("repeated wording " + q.id); stems.add(q.q); });
 const tid = new Set();
 terms.forEach(t => {
   if (tid.has(t.id)) bad.push("dup " + t.id);
