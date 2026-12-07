@@ -30,3 +30,11 @@ if (PRIV.test(html)) bad.push("index.html mentions a private name");
 if (/peoplecert|jaron/i.test(html)) bad.push("index.html mentions a personal or marked name");
 if (bad.length) { console.error("VALIDATION FAILED", bad); process.exit(1); }
 console.log("validation ok: " + quiz.length + " questions, " + terms.length + " terms");
+
+// index.html is generated: it must match a fresh build from src/ and data/
+const norm = s => s.replace(/"build":"[\d-]*"/, '"build":""').replace(/\r/g, "");
+const fresh = require("child_process").execFileSync("python", ["-c",
+  "import sys;sys.path.insert(0,'src');import build;sys.stdout.buffer.write(build.render('').encode('utf8'))"],
+  { cwd: path.join(__dirname, ".."), maxBuffer: 1 << 26 }).toString("utf8");
+if (norm(fresh) !== norm(html)) { console.error("VALIDATION FAILED: index.html is out of date. Run: python src/build.py"); process.exit(1); }
+console.log("index.html matches its source");
