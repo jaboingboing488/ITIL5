@@ -105,8 +105,7 @@ function M(id){for(var i=0;i<S.modules.length;i++)if(S.modules[i].id===id)return
 function modTerms(id){return S.terms.filter(function(t){return t.module===id})}
 
 /* ---------- progress logic ---------- */
-function quizPass(m){var q=(m.quizzes||[]).filter(function(x){return x.pct>=85}).sort(function(a,b){return a.ts-b.ts});
- for(var i=0;i<q.length;i++)for(var j=i+1;j<q.length;j++)if(q[j].ts-q[i].ts>=48*3600*1000)return true;return false}
+function quizPass(m){return (m.quizzes||[]).some(function(x){return x.pct>=100})}
 function gateInfo(){var g=S.log.gate,n=0;for(var i=g.length-1;i>=0&&n<3;i--){if(g[i].score>=32)n++;else break}
  var last=g.slice(-3),srcs={};last.forEach(function(x){srcs[(x.src||"").toLowerCase()]=1});
  return{n:n,met:n>=3&&Object.keys(srcs).length>=2,srcCount:Object.keys(srcs).length}}
@@ -123,7 +122,7 @@ function crit(m){var id=m.id,L=[];
   c("terms","Learn the cards: explain the tricky ones in your own words and recall the rest ("+(ts.length-low.length)+" of "+ts.length+" done)",low.length===0,low.length?"Learn the cards for this module. Open the Cards tab and the card \""+low[0].name+"\", read it, then tap Explain it (Feynman) and say it in your own words.":"");
   var best=(m.quizzes||[]).reduce(function(a,x){return Math.max(a,x.pct)},0);
   if(uqPool(id).length){var ub=uqBest(id);c("uq","Understanding practice: score 80% or more (best so far "+ub+"%)",ub>=80,"Practice what the words mean. Open the Quiz tab, choose Understanding practice, pick this module and aim for 80% or more.")}
-  c("quiz","Module quiz: score 85% or more twice, at least 2 days apart (best so far "+best+"%)",quizPass(m),"Take the module quiz. Open the Quiz tab, choose this module under Module quiz (20 questions). Aim for 85% or more, twice, at least two days apart.");
+  c("quiz","Module quiz: score 100% (best so far "+best+"%)",quizPass(m),"Take the module quiz. Open the Quiz tab, choose this module under Module quiz (up to 20 questions). You need 100% to pass the module.");
   var wa=S.log.workApps.filter(function(w){return w.module===id}).length;
   c("work","Log one real work event for this module ("+wa+" so far)",wa>=1,"Log one real work event that relates to this module. Open the Work tab, describe it in plain words and tag it. Tap See an example if you are unsure.")}
  else if(id==="M7"){var n=S.log.sims.length;c("sims","Take 2 full practice exams: 40 questions in 60 minutes ("+Math.min(2,n)+" of 2)",n>=2,"Take a full practice exam. Open the Quiz tab and start a practice exam: 40 questions in 60 minutes.")}
@@ -178,6 +177,8 @@ function vToday(){
  h+='</div>';
  h+=examCard()+backupNudge();
  h+='<div class="card"><h2>Your progress</h2>';
+ var mp=S.modules.filter(function(m){return /^M[1-6]$/.test(m.id)&&quizPass(m)}).length;
+ h+='<div class="row"><span>Modules passed at 100%</span><b>'+mp+' of 6</b></div>'+bar(mp/6*100);
  h+='<div class="row"><span>Course steps done</span><b>'+Math.round(fr*100)+'%</b></div>'+bar(fr*100);
  h+='<div class="row" style="margin-top:12px"><span>Cards you can recall</span><b>'+r2+' of '+terms.length+'</b></div>'+bar(r2/terms.length*100)+'<div class="mut">Level 2 or higher means you can say it from memory.</div>';
  h+='<div class="row" style="margin-top:12px"><span>Exam readiness</span><b>'+g.n+' of 3</b></div>'+bar(g.n/3*100)+'<div class="mut">'+(g.met?'Ready: three practice exams in a row at 32 or more.':'Ready when three timed practice exams in a row score 32 or more out of 40, from at least two sources.')+'</div></div>';
@@ -269,7 +270,7 @@ function vQuiz(){
   h+='<div class="card"><h2>Baseline</h2><div class="mut">Take this once, before you study, to see where you start. Do not worry about the score. 20 mixed questions, about 15 minutes.'+(S.log.baseline?' Last result: '+S.log.baseline.score+' of '+S.log.baseline.total+' on '+esc(S.log.baseline.date)+'.':'')+'</div><button class="w" data-a="qstart" data-v="baseline" style="margin-top:10px">'+(S.log.baseline?'Retake the baseline':'Take the baseline')+'</button></div>';
   if(UQ.length){var pm=S.practiceMod||currentModule().id;var uopts=['<option value="ALL">All modules ('+UQ.length+' questions)</option>'].concat(["M1","M2","M3","M4","M5","M6"].filter(function(m){return uqPool(m).length}).map(function(m){return '<option value="'+m+'"'+(m===pm?' selected':'')+'>Module '+m.slice(1)+' ('+uqPool(m).length+' questions'+(uqBest(m)?', best '+uqBest(m)+'%':'')+')</option>'})).join("");
    h+='<div class="card"><h2>Understanding practice</h2><div class="mut">Best for learning. Questions about what things mean and how they differ. After each answer you see a one-line explanation. Independent source: study book and online guides.</div><select id="uqm">'+uopts+'</select><button class="w" data-a="uqstart" style="margin-top:8px">Start</button></div>'}
-  h+='<div class="card"><h2>Module quiz</h2><div class="mut">Use after you have read the lesson and learned the cards. Up to 20 questions. From Module 3 on, about a third are from earlier modules. Aim for 85% or more, twice, at least two days apart.</div><select id="qm">'+S.modules.filter(function(m){return /^M[1-6]$/.test(m.id)}).map(function(m){return '<option value="'+m.id+'"'+(m.id===(S.practiceMod||currentModule().id)?' selected':'')+'>'+esc(modLabel(m))+' ('+qpool([m.id]).length+')</option>'}).join("")+'</select><button class="w" data-a="qstart" data-v="module" style="margin-top:8px">Start module quiz</button></div>';
+  h+='<div class="card"><h2>Module quiz</h2><div class="mut">Use after you have read the lesson and learned the cards. Up to 20 questions. From Module 3 on, about a third are from earlier modules. You need 100% to pass the module.</div><select id="qm">'+S.modules.filter(function(m){return /^M[1-6]$/.test(m.id)}).map(function(m){return '<option value="'+m.id+'"'+(m.id===(S.practiceMod||currentModule().id)?' selected':'')+'>'+esc(modLabel(m))+' ('+qpool([m.id]).length+')</option>'}).join("")+'</select><button class="w" data-a="qstart" data-v="module" style="margin-top:8px">Start module quiz</button></div>';
   var wk=weakPool().length;h+='<div class="card"><h2>Weak spots</h2><div class="mut">Quiz questions you got wrong before ('+wk+' so far).</div><button class="w" data-a="qweak" style="margin-top:8px"'+(wk?'':' disabled')+'>Practice weak spots</button></div>';
   h+='<div class="card"><h2>Mixed practice</h2><div class="mut">20 random questions from all modules. A quick warm-up.</div><button class="w g" data-a="qstart" data-v="mixed" style="margin-top:8px">Start mixed practice</button></div>';
   h+='<div class="card"><h2>Simulation: practice exam</h2><div class="mut">The real exam format: 40 questions in 60 minutes, no explanations until the end. 26 correct is the real pass mark. Your own target is 32 so you pass with room to spare. Do this after you finish the modules.</div><button class="w" data-a="qstart" data-v="sim" style="margin-top:8px">Start a practice exam</button></div>';
